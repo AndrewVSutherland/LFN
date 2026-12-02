@@ -1,0 +1,7 @@
+g2match
+src/*.o
+src/*.d
+tests/simd512_test
+g3match_hyp
+g3match_spq
+g3match_spq.d
